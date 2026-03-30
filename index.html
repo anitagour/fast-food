@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fast Food Center</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="shortcut icon"
+      href="assets/images/logo.jpg"
+      type="image/x-icon"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!-- fanybox -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"
+    />
+    <!------- owlcarousal  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
+  </head>
+  <body>
+    <!--============ header section start  ===========-->
+    <header>
+      <nav class="navbar navbar-expand-lg sticky-top bg-black">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html"
+            ><img src="assets/images/logo.jpg" width="100" alt=""
+          /></a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="singup.html">SingUp</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="singin.html">SingIn</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact-us.html">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!---================ banner section ===================-->
+    <section class="carousel-section">
+      <div
+        id="carouselExampleInterval"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="2000">
+            <img
+              src="assets/images/banner-2.png"
+              class="d-block w-100"
+              alt="..."
+            />
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+            <img
+              src="assets/images/banner-1.png"
+              class="d-block w-100"
+              alt="..."
+            />
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+            <img
+              src="assets/images/banner-3.png"
+              class="d-block w-100"
+              alt="..."
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleInterval"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!--================= Food Category  ====================-->
+    <section class="client-section pb-3 my-5">
+      <img class="t-img" src="assets/images/f-img-2.png" alt="" />
+      <div class="container">
+        <div class="heading text-center">
+          <span class="heading-span"><i>Food Category</i></span>
+          <h2 class="sec-title mt-4">
+            Browse Fast Foods <span class="text-theme">Category</span>
+          </h2>
+          <img
+            class="img-anime-style-1 mt-3"
+            src="assets/img/icon/title-shape.png"
+            alt="img"
+          />
+        </div>
+        <div class="container-fluid mt-5">
+          <div class="row">
+            <div class="col-md-12">
+              <div id="news-slider" class="owl-carousel">
+                <div
+                  class="post-slide"
+                  data-aos="fade-up"
+                  data-aos-duration="1500"
+                  data-aos-delay="300"
+                >
+                  <div class="bot-img">
+                    <img src="assets/images/cat-1-bottom.png" alt="" />
+                  </div>
+                  <div class="post-img">
+                    <img src="assets/images/categeory/burger.png" alt="" />
+                    <a href="#" class="over-layer"
+                      ><i class="fa fa-link"></i
+                    ></a>
+                  </div>
+                  <div class="post-content">
+                    <h3 class="box-title">
+                      <a href="contact-us.html">Dominos Pizza</a>
+                    </h3>
+                    <p>25 Items Available</p>
+                  </div>
+                </div>
+
+                <div
+                  class="post-slide"
+                  data-aos="fade-up"
+                  data-aos-duration="1500"
+                  data-aos-delay="600"
+                >
+                  <div class="bot-img">
+                    <img src="assets/images/cat-1-bottom.png" alt="" />
+                  </div>
+                  <div class="post-img">
+                    <img src="assets/images/categeory/cheez-roll.png" alt="" />
+                    <a href="#" class="over-layer"
+                      ><i class="fa fa-link"></i
+                    ></a>
+                  </div>
+                  <div class="post-content">
+                    <h3 class="box-title">
+                      <a href="contact-us.html">Dominos Pizza</a>
+                    </h3>
+                    <p>25 Items Available</p>
+                  </div>
+                </div>
+
+                <div
+                  class="post-slide"
+                  data-aos="fade-up"
+                  data-aos-duration="1500"
+                  data-aos-delay="900"
+                >
+                  <div class="bot-img">
+                    <img src="assets/images/cat-1-bottom.png" alt="" />
+                  </div>
+                  <div class="post-img">
+                    <img src="assets/images/categeory/fry-rice.png" alt="" />
+                    <a href="#" class="over-layer"
+                      ><i class="fa fa-link"></i
+                    ></a>
+                  </div>
+                  <div class="post-content">
+                    <h3 class="box-title">
+                      <a href="contact-us.html">Dominos Pizza</a>
+                    </h3>
+                    <p>25 Items Available</p>
+                  </div>
+                </div>
+
+                <div
+                  class="post-slide"
+                  data-aos="fade-up"
+                  data-aos-duration="1500"
+                  data-aos-delay="600"
+                >
+                  <div class="bot-img">
+                    <img src="assets/images/cat-1-bottom.png" alt="" />
+                  </div>
+                  <div class="post-img">
+                    <img src="assets/images/categeory/momos.png" alt="" />
+                    <a href="#" class="over-layer"
+                      ><i class="fa fa-link"></i
+                    ></a>
+                  </div>
+                  <div class="post-content">
+                    <h3 class="box-title">
+                      <a href="contact-us.html">Dominos Pizza</a>
+                    </h3>
+                    <p>25 Items Available</p>
+                  </div>
+                </div>
+
+                <div
+                  class="post-slide"
+                  data-aos="fade-down"
+                  data-aos-duration="1500"
+                  data-aos-delay="300"
+                >
+                  <div class="bot-img">
+                    <img src="assets/images/cat-1-bottom.png" alt="" />
+                  </div>
+                  <div class="post-img">
+                    <img src="assets/images/categeory/noodles.jpg" alt="" />
+                    <a href="#" class="over-layer"
+                      ><i class="fa fa-link"></i
+                    ></a>
+                  </div>
+                  <div class="post-content">
+                    <h3 class="box-title">
+                      <a href="contact-us.html">Dominos Pizza</a>
+                    </h3>
+                    <p>25 Items Available</p>
+                  </div>
+                </div>
+
+                <div
+                  class="post-slide"
+                  data-aos="fade-down"
+                  data-aos-duration="1500"
+                  data-aos-delay="600"
+                >
+                  <div class="bot-img">
+                    <img src="assets/images/cat-1-bottom.png" alt="" />
+                  </div>
+                  <div class="post-img">
+                    <img src="assets/images/categeory/Sandwich.png" alt="" />
+                    <a href="#" class="over-layer"
+                      ><i class="fa fa-link"></i
+                    ></a>
+                  </div>
+                  <div class="post-content">
+                    <h3 class="box-title">
+                      <a href="contact-us.html">Dominos Pizza</a>
+                    </h3>
+                    <p>25 Items Available</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        class="bot-img"
+        src="assets/images/side-img2.png"
+        width="150"
+        alt=""
+      />
+    </section>
+    <!--============ About section =============-->
+    <section class="about-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7">
+            <div
+              class="ab-img"
+              data-tilt
+              data-aos="zoom-in"
+              data-aos-duration="1500"
+              data-aos-delay="300"
+            >
+              <img
+                src="assets/images/categeory/about-img.png"
+                width="100%"
+                alt=""
+              />
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="ab-heading">
+              <span class="heading-span"
+                ><i><b>About our restaurant</b></i></span
+              >
+              <h1 class="sec-title-1 mt-4" style="text-transform: uppercase">
+                <b> We Invite you to visit our Fast food</b>
+                <span class="text-theme"><b>Restaurant</b></span>
+              </h1>
+              <p>
+                At the heart of our kitchen are bold flavors, high-quality
+                ingredients, and a commitment to consistency. From juicy
+                burgers, crispy fries, and cheesy pizzas to spicy wraps and
+                refreshing drinks, every item on our menu is made to order and
+                packed with taste.
+              </p>
+              <h5>Ani Kashyap</h5>
+              <p>Restaurant owner</p>
+
+              <a class="ab-btn btn-style506" href="about.html"
+                >VISIT OUR RESTAURANT</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!------- card section  start -->
+    <section class="card-section py-5 mt-5">
+      <div
+        class="heading text-center"
+        data-aos="zoom-in"
+        data-aos-duration="1500"
+        data-aos-delay="300"
+      >
+        <span class="heading-span"><i>Our Fast Foods</i></span>
+        <h1 class="sec-title1 mt-4">
+          Our Delicious <span class="text-theme">Fast Foods</span>
+        </h1>
+        <img
+          class="img-anime-style-1 mt-3"
+          src="assets/img/icon/title-shape.png"
+          alt="img"
+        />
+      </div>
+      <div class="container py-5">
+        <div class="row">
+          <div
+            class="col-lg-3 mb-3"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="300"
+          >
+            <div class="card-box text-center" data-tilt>
+              <div class="card-img">
+                <img src="assets/images/food-1-1.png" width="150" alt="" />
+              </div>
+              <div class="card-heading">
+                <h5>Delicious Black Burger</h5>
+                <p>
+                  At the heart of our kitchen are bold flavors, high-quality
+                  ingredients
+                </p>
+              </div>
+              <button><a href="singup.html">Order Now</a></button>
+            </div>
+          </div>
+          <div
+            class="col-lg-3 mb-3"
+            data-aos="fade-down"
+            data-aos-duration="1500"
+            data-aos-delay="600"
+          >
+            <div class="card-box text-center" data-tilt>
+              <div class="card-img">
+                <img src="assets/images/food-1-2.png" width="150" alt="" />
+              </div>
+              <div class="card-heading">
+                <h5>Fiery Beef Stack</h5>
+                <p>
+                  At the heart of our kitchen are bold flavors, high-quality
+                  ingredients
+                </p>
+              </div>
+              <button><a href="singup.html">Order Now</a></button>
+            </div>
+          </div>
+          <div
+            class="col-lg-3 mb-3"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="900"
+          >
+            <div class="card-box text-center" data-tilt>
+              <div class="card-img">
+                <img src="assets/images/food-1-3.png" width="150" alt="" />
+              </div>
+              <div class="card-heading">
+                <h5>Golden Crispy Fries</h5>
+                <p>
+                  At the heart of our kitchen are bold flavors, high-quality
+                  ingredients
+                </p>
+              </div>
+              <button><a href="singup.html">Order Now</a></button>
+            </div>
+          </div>
+          <div
+            class="col-lg-3 mb-3"
+            data-aos="fade-down"
+            data-aos-duration="1500"
+            data-aos-delay="1200"
+          >
+            <div class="card-box text-center" data-tilt>
+              <div class="card-img">
+                <img src="assets/images/food-1-4.png" width="150" alt="" />
+              </div>
+              <div class="card-heading">
+                <h5>Tangy Grilled Sandwich</h5>
+                <p>
+                  At the heart of our kitchen are bold flavors, high-quality
+                  ingredients
+                </p>
+              </div>
+              <button><a href="singup.html">Order Now</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--============ Menu Card section start =============-->
+    <section class="Menu-card py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <div
+              class="menu-img"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="300"
+            >
+              <img src="assets/images/menu-1-1.jpg" width="100%" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="heading text-center">
+              <span class="heading-span"><i>Menu Card</i></span>
+              <h2 class="sec-title1 mt-4">
+                Our Fast Foods <span class="text-theme"> Menu Card</span>
+              </h2>
+              <img
+                class="img-anime-style-1 mt-3"
+                src="assets/img/icon/title-shape.png"
+                alt="img"
+              />
+            </div>
+            <div
+              class="m-list mt-3"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="300"
+            >
+              <div class="m-con">
+                <h4>Grilled Salmon with Dil Sauce</h4>
+                <p>Candied Jerusalem artichokes, truffle</p>
+              </div>
+              <div class="m-price text-danger">
+                <h3>&#8377; 40</h3>
+              </div>
+            </div>
+            <div
+              class="m-list mt-3"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="600"
+            >
+              <div class="m-con">
+                <h4>Roast Beef with Vegetable</h4>
+                <p>Candied Jerusalem artichokes, truffle</p>
+              </div>
+              <div class="m-price text-danger">
+                <h3>&#8377; 80</h3>
+              </div>
+            </div>
+            <div
+              class="m-list mt-3"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="900"
+            >
+              <div class="m-con">
+                <h4>Marrakesh Vegetarian Curry</h4>
+                <p>Candied Jerusalem artichokes, truffle</p>
+              </div>
+              <div class="m-price text-danger">
+                <h3>&#8377; 60</h3>
+              </div>
+            </div>
+            <div
+              class="m-list mt-3"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="1200"
+            >
+              <div
+                class="m-con"
+                data-aos="fade-up"
+                data-aos-duration="1500"
+                data-aos-delay="1500"
+              >
+                <h4>Spicy Vegan Potato Curry</h4>
+                <p>Candied Jerusalem artichokes, truffle</p>
+              </div>
+              <div class="m-price text-danger">
+                <h3>&#8377; 140</h3>
+              </div>
+            </div>
+            <div
+              class="m-list mt-3"
+              data-aos="fade-up"
+              data-aos-duration="1800"
+              data-aos-delay="300"
+            >
+              <div class="m-con">
+                <h4>Apple Pie with Cream</h4>
+                <p>Candied Jerusalem artichokes, truffle</p>
+              </div>
+              <div class="m-price text-danger">
+                <h3>&#8377; 90</h3>
+              </div>
+            </div>
+            <div
+              class="m-list mt-3"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="2000"
+            >
+              <div class="m-con">
+                <h4>French Onion Soup</h4>
+                <p>Candied Jerusalem artichokes, truffle</p>
+              </div>
+              <div class="m-price text-danger">
+                <h3>&#8377; 120</h3>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-3"
+            data-aos="fade-down"
+            data-aos-duration="1500"
+            data-aos-delay="600"
+          >
+            <div class="menu-img-1 mt-5">
+              <img src="assets/images/menu-1-1.jpg" width="100%" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--============ Super Delicious section start --------->
+    <section class="coming-soon-sec-1 bg-#ff9924 overflow-hidden">
+      <img
+        class="round-shape-top"
+        src="assets/img/shape/shape-top-smoke.png"
+        alt="img"
+      />
+      <div class="container">
+        <div class="row gy-40 align-items-center">
+          <div class="col-xl-4 col-lg-4">
+            <div class="coming-left">
+              <img
+                src="assets/img/coming/coming-left-1.png"
+                width="600"
+                alt="img"
+              />
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-4">
+            <div class="coming-soon py-5">
+              <h5 class="coming-top-title text-anime-style-2">
+                save up to <span>50%</span> off
+              </h5>
+              <h2 class="coming-middle-title text-anime-style-1">
+                <span>Super</span> Delicious
+              </h2>
+              <h2 class="coming-title text-anime-style-1">Burger</h2>
+              <div class="upcoming-counter-wrap">
+                <p
+                  class="box-text wow fadeinleft"
+                  data-wow-delay=".3s"
+                  style="
+                    visibility: visible;
+                    animation-delay: 0.3s;
+                    animation-name: fadeinleft;
+                  "
+                >
+                  Limited Time Offer
+                </p>
+                <ul
+                  class="upcoming-counter counter-list"
+                  data-offer-date="07/03/2029"
+                >
+                  <li
+                    class="wow fadeinup"
+                    data-wow-delay=".4s"
+                    style="
+                      visibility: visible;
+                      animation-delay: 0.4s;
+                      animation-name: fadeinup;
+                    "
+                  >
+                    <div class="day count-number">1312</div>
+                    <span class="count-name">Days</span>
+                  </li>
+                  <li
+                    class="wow fadeinup"
+                    data-wow-delay=".5s"
+                    style="
+                      visibility: visible;
+                      animation-delay: 0.5s;
+                      animation-name: fadeinup;
+                    "
+                  >
+                    <div class="hour count-number">21</div>
+                    <span class="count-name">Hours</span>
+                  </li>
+                  <li
+                    class="wow fadeinup"
+                    data-wow-delay=".6s"
+                    style="
+                      visibility: visible;
+                      animation-delay: 0.6s;
+                      animation-name: fadeinup;
+                    "
+                  >
+                    <div class="minute count-number">18</div>
+                    <span class="count-name">Minutes</span>
+                  </li>
+                  <li
+                    class="wow fadeinup"
+                    data-wow-delay=".7s"
+                    style="
+                      visibility: visible;
+                      animation-delay: 0.7s;
+                      animation-name: fadeinup;
+                    "
+                  >
+                    <div class="seconds count-number">12</div>
+                    <span class="count-name">Seconds</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-4">
+            <div
+              class="coming-right wow fadeinright"
+              style="visibility: visible; animation-name: fadeinright"
+            >
+              <img
+                src="assets/img/coming/coming-right.png"
+                width="600"
+                alt="img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--============= Meet  our cheif =============-->
+
+    <section class="Menu-card py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <div
+              class="th-team team-card"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="300"
+            >
+              <div class="img-wrap">
+                <div class="team-img">
+                  <img src="assets/images/team_1_1.png" alt="Team" />
+                </div>
+              </div>
+              <div class="team-card-content">
+                <h3 class="box-title">
+                  <a href="#">Chef-1</a>
+                </h3>
+                <span class="team-desig">Expert Chef</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div
+              class="heading text-center"
+              data-aos="fade-down"
+              data-aos-duration="1500"
+              data-aos-delay="600"
+            >
+              <span class="heading-span"><i>Food Category</i></span>
+              <h2 class="sec-title1 mt-4">
+                Browse Fast Foods <span class="text-theme">Category</span>
+              </h2>
+              <img
+                class="img-anime-style-1 mt-3"
+                src="assets/img/icon/title-shape.png"
+                alt="img"
+              />
+            </div>
+            <div class="row">
+              <div class="col-lg-6 mt-3">
+                <div
+                  class="th-team team-card"
+                  data-aos="fade-up"
+                  data-aos-duration="1500"
+                  data-aos-delay="900"
+                >
+                  <div class="img-wrap">
+                    <div class="team-img">
+                      <img src="assets/images/team_1_3.png" alt="Team" />
+                    </div>
+                  </div>
+                  <div class="team-card-content">
+                    <h3 class="box-title">
+                      <a href="#">Chef-2</a>
+                    </h3>
+                    <span class="team-desig">Expert Chef</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 mt-3">
+                <div
+                  class="th-team team-card"
+                  data-aos="fade-down"
+                  data-aos-duration="1500"
+                  data-aos-delay="1200"
+                >
+                  <div class="img-wrap">
+                    <div class="team-img">
+                      <img src="assets/images/team_1_4.png" alt="Team" />
+                    </div>
+                  </div>
+                  <div class="team-card-content">
+                    <h3 class="box-title">
+                      <a href="#">Chef-3</a>
+                    </h3>
+                    <span class="team-desig">Expert Chef</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3">
+            <div
+              class="th-team team-card"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="900"
+            >
+              <div class="img-wrap">
+                <div class="team-img">
+                  <img src="assets/img/team/team_1_2.png" alt="Team" />
+                </div>
+              </div>
+              <div class="team-card-content">
+                <h3 class="box-title">
+                  <a href="#">Chef-4</a>
+                </h3>
+                <span class="team-desig">Expert Chef</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--============ footer section =============-->
+    <footer class="footer-section py-5">
+      <h1 class="text-center mb-5">Let’s Talk With Us</h1>
+      <img class="ft-img" src="assets/images/footer-top-img.png" alt="" />
+      <div class="container">
+        <div class="row">
+          <div
+            class="col-md-4 mt-3"
+            data-aos="zoom-in"
+            data-aos-duration="1500"
+            data-aos-delay="300"
+          >
+            <div class="footer-box">
+              <div class="foot-heading text-center">
+                <h4>Contact Info</h4>
+                <img
+                  src="assets/img/icon/f-title-icon.png"
+                  width="130"
+                  alt=""
+                />
+              </div>
+              <div class="foot-content text-center">
+                <h6 class="text-light">
+                  Phone Number: <a href="tel:+91-9998767354"> +91-9998767354</a>
+                </h6>
+                <h6 class="text-light">
+                  Email ID
+                  <a href="mailto:gour007@gmail.com">gour007@gmail.com</a>
+                </h6>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-4 mt-3"
+            data-aos="zoom-in"
+            data-aos-duration="1500"
+            data-aos-delay="600"
+          >
+            <div class="footer-box">
+              <div class="foot-heading text-center">
+                <h4>Quick Link</h4>
+                <img
+                  src="assets/img/icon/f-title-icon.png"
+                  width="130"
+                  alt=""
+                />
+              </div>
+              <div class="foot-content text-center">
+                <h6 class="text-light">
+                  <a href="index.html">Home </a> &nbsp; - &nbsp;
+                  <a href="about.html"> About Us </a>&nbsp; -
+                  <a href="singin.html">SingIn </a> &nbsp; <br />
+                  <br />
+                  <a href="singup.html">SingUp </a> &nbsp; - &nbsp;
+                  <a href="contact-us.html"> Contact Us </a>&nbsp;
+                </h6>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-4 mt-3"
+            data-aos="zoom-in"
+            data-aos-duration="1500"
+            data-aos-delay="900"
+          >
+            <div class="footer-box">
+              <div class="foot-heading text-center">
+                <h4>Restaurant Address</h4>
+                <img
+                  src="assets/img/icon/f-title-icon.png"
+                  width="130"
+                  alt=""
+                />
+              </div>
+              <div class="foot-content text-center">
+                <h6 class="text-light">
+                  Location:
+                  <a href="mailto:gour007@gmail.com"
+                    >Mumbai <br />
+                    <br />
+                    Maharastra 401208</a
+                  >
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- <div class="footer-bottom ">
+        <div class="container-fluid">
+          <div class="row copy-right-content">
+            <div class="col-lg-4">
+              <div class="fb-box ">
+                 <div class="foot-heading text-center">
+                <h6 class="text-light">@Copyright 2025 <a style="color: #f1c40f;;" href="singup.html">Ani Resto</a>. All Rights Reserved.</h6>
+               
+              </div> 
+              </div>
+            </div>
+            <div class="col-lg-4"></div>
+            <div class="col-lg-4">
+               <div class="fb-box ">
+                 <div class="foot-heading text-center">
+                <h6 class="text-light">@Copyright 2025 <a style="color: #f1c40f;;" href="singup.html">Ani Resto</a>. All Rights Reserved.</h6>
+               
+              </div> 
+              </div>
+            </div>
+          </div>
+        </div>
+       </div> -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+      integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+      integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script>
+      $(".owl-carousel").owlCarousel({
+        loop: true,
+        margin: 10,
+        nav: true,
+        autoplay: true,
+        dragEndSpeed: 1,
+        autoplayTimeout: 1500,
+        responsive: {
+          0: {
+            items: 1,
+          },
+          600: {
+            items: 3,
+          },
+          1000: {
+            items: 4,
+          },
+        },
+      });
+    </script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="assets/js/vanilla-tilt.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
